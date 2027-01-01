@@ -1,0 +1,11 @@
+#!name=美团外卖去广告
+#!desc=上游：xingjiu29/Meituan-Waimai。需MITM。仅供本人学习使用，版权归原作者，侵权联系删除。本文件为索引占位，实际规则以上游为准：https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/refs/heads/main/Meituan%20Waimai.sgmodule
+#!category=广告管理
+#!author=xingjiu29/Meituan-Waimai
+
+# Upstream: https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/refs/heads/main/Meituan%20Waimai.sgmodule
+# Attribution retained. No unlock/crack content.
+# Install upstream module directly, or use Astro-Adblock-Merged.sgmodule as base layer.
+
+[Rule]
+# (placeholder - see upstream)

@@ -1,0 +1,11 @@
+#!name=番茄小说去广告
+#!desc=上游：messiah27/rule_for_quantumultX。需MITM；另参考 zhiaon/Modules https://github.com/zhiaon/Modules。仅供本人学习使用，版权归原作者，侵权联系删除。本文件为索引占位，实际规则以上游为准：https://github.com/messiah27/rule_for_quantumultX
+#!category=广告管理
+#!author=messiah27/rule_for_quantumultX
+
+# Upstream: https://github.com/messiah27/rule_for_quantumultX
+# Attribution retained. No unlock/crack content.
+# Install upstream module directly, or use Astro-Adblock-Merged.sgmodule as base layer.
+
+[Rule]
+# (placeholder - see upstream)
